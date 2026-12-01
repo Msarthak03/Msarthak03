@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Program Analyst Trainee at Cognizant Technology Solutions, Pune, working as a Java Application Developer on enterprise-grade projects. I'm passionate about building scalable microservices, cloud-native applications, and solving real-world problems with code.<br>🎓 2024 Computer Science Graduate with strong academic foundation<br>💼 Current Role: Backend Engineer | Java/Spring Boot specialist<br>🔥 Focus Areas: Microservices, Distributed Systems, Spring Boot, Apache Kafka, REST APIs<br>📚 Always Learning: Cloud platforms, DevOps, System Design
+I'm a Program Analyst at Cognizant Technology Solutions, Pune, working as a Java Application Developer on enterprise-grade projects. I'm passionate about building scalable microservices, cloud-native applications, and solving real-world problems with code.<br>🎓 2024 Computer Science Graduate with strong academic foundation<br>💼 Current Role: Backend Engineer | Java/Spring Boot specialist<br>🔥 Focus Areas: Microservices, Distributed Systems, Spring Boot, Apache Kafka, REST APIs<br>📚 Always Learning: Cloud platforms, DevOps, System Design
 
 
 ## 🌐 Socials:
